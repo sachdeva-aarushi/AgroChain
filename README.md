@@ -10,7 +10,7 @@ An open-source agricultural trading platform connecting farmers, traders, transp
 [![Next.js](https://img.shields.io/badge/Next.js-15-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://nextjs.org)
 [![Solidity](https://img.shields.io/badge/Solidity-0.8.28-363636?style=for-the-badge&logo=solidity&logoColor=white)](https://soliditylang.org)
 [![Turborepo](https://img.shields.io/badge/Turborepo-Monorepo-EF4444?style=for-the-badge&logo=turborepo&logoColor=white)](https://turbo.build)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge&labelColor=1a1a1a)](#license)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge&labelColor=1a1a1a)](LICENSE)
 
 [Web Application](https://agro-chain-web.vercel.app) | [Smart Contract Explorer](https://explorer-mezame.shardeum.org/account/0x62101bd18f7466E86D8792b16aEE50ed027fD5D1) | [Mandi Intelligence Docs](docs/technical/mandi-intelligence.md)
 
@@ -429,9 +429,3 @@ Reference template: [`backend/.env.example`](backend/.env.example)
 - Complete the React Native mobile screens in `apps/mobile` using `@agrochain/ui` and native `AsyncStorage`.
 - Enable decentralized document storage on IPFS via Pinata for quality certificates and invoices.
 - Transition from custodial relay signing to user-signed meta-transactions (EIP-2771) and deploy to Shardeum mainnet.
-
----
-
-## License
-
-This project is licensed under the **MIT License**. See the `SPDX-License-Identifier: MIT` header in [`contracts/contracts/TradeAgreement.sol`](contracts/contracts/TradeAgreement.sol).
